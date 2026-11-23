@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <style>
+        body{
+            place-items: center;
+        }
+      .container{
+        display: grid;
+        grid-template-rows: 1fr auto 1fr;
+        width: 570px;
+        background-color:aliceblue;
+        border: 20px solid blue;
+      }
+      .head{
+        background-color: lightgrey;
+        text-align: center;
+        font-weight: bold;
+        padding: 20px;
+        font-size: 30px;
+      }
+      .label{
+        font-size: 14px;
+        margin-bottom: 3px;
+      }
+      .footer{
+       background-color: lightgrey; 
+       padding: 20px;
+       display: flex;
+       justify-content: end;
+      }
+      button{
+        background-color: blue;
+        border-radius: 10px;
+        padding: 5px;
+        width: 100px;
+        border:none;
+        color:white;
+
+      }
+      .full{
+        grid-column: span 2;
+      }
+      .field {
+            display: flex;
+            flex-direction: column;
+      }
+      .body{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap:20px;
+        padding: 20px;
+      }
+      .income{
+        display:flex;
+        gap:20px;
+      }
+      .income span {
+          background-color: blue;
+          color: white;
+          padding: 5px;
+          border-radius: 4px;
+          font-size: 14px;
+      }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="head">Create Account</div>
+        <div class="body">
+            <div class="field">
+                <label>First name *</label>
+                <input type="text" placeholder="enter your first name">
+            </div>
+            <div class="field">
+                <label>Last name</label>
+                <input type="text" placeholder="enter your last name">
+            </div>
+            <div class="field full">
+                <label>Email *</label>
+                <input type="email" placeholder="enter your email">
+            </div>
+
+            <div class="field">
+                <label>Password *</label>
+                <input type="password" placeholder="enter your password">
+            </div>
+
+            <div class="field">
+                <label>Confirm Password *</label>
+                <input type="password" placeholder="enter your password again">
+            </div>
+
+            <div class="field">
+                <label>Gender:</label>
+                <div class="options">
+                    <input type="radio" name="gender" id="male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" name="gender" id="female">
+                    <label for="female">Female</label>
+                </div>
+            </div>
+            <div class="field">
+                <label>Hobbies</label>
+                <div class="options">
+                    <input type="checkbox" id="music">
+                    <label for="music">Music</label>
+
+                    <input type="checkbox" id="sports">
+                    <label for="sports">Sports</label>
+
+                    <input type="checkbox" id="travel">
+                    <label for="travel">Travel</label>
+
+                    <input type="checkbox" id="movies">
+                    <label for="movies">Movies</label>
+                </div>
+            </div>
+            <div class="field">
+              <label>Soutce of income</label>
+              <select>
+                <option>Employed</option>
+                <option>Self-employed</option>
+                <option>Unemployed</option>
+                <option>Student</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Income</label>
+              <div class="income">
+                 <input type="range" min="0" max="50">
+                 <span>20K</span>
+              </div>
+            </div>
+            <div class="field">
+              <label>Upload Profile Picture</label>
+              <input type="file" >
+  
+            </div>
+            <div class="field">
+              <label>Age</label>
+              <input type="number">
+            </div>
+            <div class="field full">
+              <label>Bio</label>
+              <textarea></textarea>
+            </div>
+
+          </div>
+        <div class="footer">
+          <button>Create</button>
+        </div>
+    </div>
+</body>
+</html>
