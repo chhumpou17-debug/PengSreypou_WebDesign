@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <style>
+
+        .wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .content span {
+            padding: 5px 10px;
+            color: white;
+        }
+
+        /* Default show BIG, hide SMALL */
+        .big {
+            display: inline-block; 
+            background: #8fd400; 
+            font-size: 32px; 
+        }
+        .small { 
+            display: none; 
+        }
+
+        @media (max-width: 500px) {
+        .big   {
+            display: none; 
+        }
+        .small {
+            display: inline-block; 
+            background: tomato; 
+            font-size: 12px; 
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="content">
+            <span class="small">I am small</span>
+            <span class="big">I'm big</span>
+        </div>
+    </div>
+</body>
+</html>

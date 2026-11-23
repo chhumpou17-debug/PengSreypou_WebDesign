@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      
+        .bar{
+            background-color: lightblue;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            
+        }
+        .middle{
+            display:grid;
+            grid-template-columns: auto;
+            padding: 15px;
+            margin: 15px;
+        }
+        .main{
+            background-color: antiquewhite;
+            margin: 15px;
+            padding: 15px;
+        }
+        .sidebar{
+            background-color: antiquewhite;
+            margin: 15px;
+            padding: 15px;
+        }
+        @media(min-width:600px) and (max-width:900px){
+            .middle{
+                grid-template-columns: repeat(2,1fr);
+            }
+        }
+        @media(min-width:900px){
+            .middle{
+                grid-template-columns: 1fr 200px;
+            }
+        }
+        .footer{
+            background-color: lightblue;
+            color: white;
+            padding: 30px;
+            text-align: center;
+
+        }
+    </style>
+</head>
+<body>
+        <div class="bar">Responsive Header</div>
+        <div class="middle">
+            <div class="main">1</div>
+            <div class="sidebar">2</div>
+
+        </div>
+        <div class="footer">footer</div>
+    
+</body>
+</html>
